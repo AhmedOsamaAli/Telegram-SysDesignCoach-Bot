@@ -1,5 +1,5 @@
 {
-  "last_sent_date": "2026-12-30",
+  "last_sent_date": "2026-12-31",
   "library_index": 104,
   "seen": [
     "5c7f0882-e1a7-4d0e-9e06-86cce9c3613a",
@@ -180,6 +180,7 @@
     "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
     "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
     "https://engineering.fb.com/?p=25429",
-    "https://medium.com/p/3c697eeed4e4"
+    "https://medium.com/p/3c697eeed4e4",
+    "https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"
   ]
 }
